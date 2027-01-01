@@ -1,1 +1,7 @@
-
+{
+  "meta": {
+    "title": "桌面通知",
+    "description": "DSH 不在前台时，权限请求与任务完成以右下角弹窗提醒，并播放鲸鱼叫声",
+    "detail": "监听 approval/request 与 agent/status；DSH 在前台时静默。通过辅助 Electron 进程实现前台检测、屏幕右下角非阻塞对话框与鲸鱼叫声。"
+  }
+}
