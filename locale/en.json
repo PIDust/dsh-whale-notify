@@ -1,1 +1,7 @@
-
+{
+  "meta": {
+    "title": "Whale Notify",
+    "description": "When DSH is in the background, permission requests and task completion pop a bottom-right dialog with a whale moan",
+    "detail": "Listens on approval/request and agent/status; silent while DSH is focused. Foreground check, bottom-right non-blocking dialog, and whale moan via a PowerShell helper process."
+  }
+}
