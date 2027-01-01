@@ -1,1 +1,42 @@
-
+{
+  "name": "dsh-whale-notify",
+  "version": "1.0.0",
+  "description": "DSH 桌面通知插件：权限请求 / 任务完成时，仅当 DSH 不在前台于屏幕右下角弹出非阻塞对话框并播放鲸鱼叫声",
+  "type": "module",
+  "main": "./plugin.mjs",
+  "files": [
+    "plugin.mjs",
+    "lib/",
+    "helper/",
+    "assets/",
+    "locale/",
+    "cordis.patch.yml"
+  ],
+  "exports": {
+    ".": "./plugin.mjs",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./assets/icon.png"
+  },
+  "dsh": {
+    "pluginType": "general",
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "compatibility": {
+      "dshReleases": {
+        "0.4.0-rc.2": ">=1.0.0"
+      }
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.0-rc.1 <0.5.0"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh": ">=0.2.0-rc.1 <0.5.0"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/PIDust/dsh-whale-notify"
+  }
+}
