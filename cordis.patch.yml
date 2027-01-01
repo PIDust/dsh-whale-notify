@@ -1,1 +1,14 @@
-
+# dsh-whale-notify（鲸鸣通知）：桌面通知插件（权限请求 / 任务完成 → 右下角弹窗 + 鲸鱼叫声）
+# 通过 bundle insert 注册到 cordis 组合树。
+- insert:
+    - id: dsh-whale-notify
+      name: '@local/dsh-whale-notify'
+      config:
+        # enabled: 弹窗总开关（false 时完全静默）
+        # soundEnabled: 鲸鱼叫声开关
+        # debounceMs: 任务完成事件合并窗口（毫秒）
+        # queueSize: 对话框排队上限（超出丢弃最旧的并记录警告）
+        enabled: true
+        soundEnabled: true
+        debounceMs: 800
+        queueSize: 5
